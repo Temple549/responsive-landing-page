@@ -1,0 +1,233 @@
+/* ==========================
+   GENERAL STYLING
+========================== */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+}
+
+/* Smooth scrolling */
+html{
+    scroll-behavior: smooth;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero-section{
+    height: 100vh;
+    background-image: url("https://images.unsplash.com/photo-1441986300917-64674bd600d");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero-section{
+    height: 100vh;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("https://images.pexels.com/photos/996329/pexels-photo-996329.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    color: white;
+
+    /* Animation */
+    animation: zoomEffect 10s ease-in-out infinite alternate;
+}
+
+/* Hero Text */
+.hero-content{
+    z-index: 2;
+    animation: fadeUp 2s ease;
+}
+
+/* Hero Heading */
+.hero-content h1{
+    animation: slideDown 1.5s ease;
+}
+
+/* Button Animation */
+.hero-content .btn{
+    animation: bounceIn 2s ease;
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+/* Background Zoom Animation */
+@keyframes zoomEffect{
+
+    from{
+        background-size: 100%;
+    }
+
+    to{
+        background-size: 110%;
+    }
+
+}
+
+/* Fade Up */
+@keyframes fadeUp{
+
+    from{
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Slide Down */
+@keyframes slideDown{
+
+    from{
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* Button Bounce */
+@keyframes bounceIn{
+
+    0%{
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    50%{
+        transform: scale(1.1);
+    }
+
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+
+}
+
+/* Dark overlay effect */
+.hero-content{
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* ==========================
+   PRODUCT SECTION
+========================== */
+
+.product-card{
+    transition: transform 0.3s ease;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Hover effect */
+.product-card:hover{
+    transform: translateY(-10px);
+}
+
+/* Product images */
+.product-image{
+    height: 250px;
+    object-fit: cover;
+}
+
+/* ==========================
+   BUTTON STYLING
+========================== */
+
+.btn-dark:hover{
+    opacity: 0.9;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer i{
+    font-size: 22px;
+    cursor: pointer;
+}
+
+footer i:hover{
+    opacity: 0.7;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+/* Tablet Devices */
+@media(max-width: 992px){
+
+    .hero-content{
+        width: 80%;
+    }
+
+    .hero-section h1{
+        font-size: 2.5rem;
+    }
+
+}
+
+/* Mobile Devices */
+@media(max-width: 768px){
+
+    .hero-section{
+        height: 80vh;
+        padding: 20px;
+    }
+
+    .hero-content{
+        width: 100%;
+        padding: 25px;
+    }
+
+    .hero-section h1{
+        font-size: 2rem;
+    }
+
+    .hero-section p{
+        font-size: 1rem;
+    }
+
+    .product-image{
+        height: 220px;
+    }
+
+}
